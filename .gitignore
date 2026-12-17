@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.web-venv/
+.env
+openclip.npz
+data.csv
+demo_data/
+indexes/
+results/
+report/
+*.pdf
+*.zip
+CHECKS.json
+SOURCE-MANIFEST.json
+README-starter.md
